@@ -11,6 +11,10 @@ API
 Azure
 
 # B
+Batch - 批量
+
+Building Block
+
 Bundle
 
 # C
@@ -35,6 +39,8 @@ Execution - 执行
 # F
 Feature - 特征
 
+Feature Extraction - 特征提取
+
 Feature Union
 
 # G
@@ -51,6 +57,8 @@ JNI
 Jupyter
 
 # L
+Label Encoding
+
 LeapFrame
 
 # M
@@ -65,10 +73,19 @@ Module - 模块
 # N
 Neural Networks - 神经网络
 
+Node - 节点
+
 Notebook
+
+NumPy
+
+# O
+One Hot Encoding
 
 # P
 Package
+
+Pandas
 
 Pip
 
@@ -92,13 +109,21 @@ Sbt
 
 Scala
 
+Schema - 模式
+
 Scikit-learn
 
 Serialization - 序列化
 
 Spark
 
+SQL
+
+String Indexing
+
 Submodule - 子模块
+
+Supervised - 监督
 
 # T
 Tensor - 张量
@@ -110,6 +135,14 @@ Tensorflow Graph
 Training - 训练
 
 Transformer
+
+Transformation
+
+# U
+Unsupervised - 非监督
+
+# V
+Vector - 向量
 
 # Z
 Zeppelin
