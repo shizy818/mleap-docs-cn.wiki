@@ -13,23 +13,58 @@ Azure
 # B
 Bundle - 包
 
+# C
+Classification - 分类
+
+Classifier - 分类器
+
+Clustering - 聚类
+
+Combust
+
 # D
+DataFrame
+
 Deserialization - 反序列化
 
+# E
+Execution - 执行
+
+# J
+Java
+
+# L
+LeapFrame
+
 # M
-Machine Learning - 机器学习
+Machine Learning （ML) - 机器学习
+
+Maven
 
 MLeap
+
+# N
+Neural Networks - 神经网络
+
+Notebook
 
 # P
 Pipeline
 
 Python
 
+PyPi
+
 # R
+Regression - 回归
+
+Restful
+
 Runtime - 运行环境
 
 # S
+Scala
+
 Scikit-learn
 
 Serialization - 序列化
@@ -38,5 +73,7 @@ Spark
 
 # T
 Tensorflow
+
+Training - 训练
 
 Transformer
