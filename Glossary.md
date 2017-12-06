@@ -13,11 +13,17 @@ Azure
 # B
 Batch - 批量
 
+Bayesian - 贝叶斯
+
 Building Block
 
 Bundle
 
 # C
+C++
+
+Chi-Squared 
+
 Classification - 分类
 
 Classifier - 分类器
@@ -26,12 +32,18 @@ Clustering - 聚类
 
 Combust
 
+Conversion - 转换
+
 # D
 Databricks
 
 DataFrame
 
 Deserialization - 反序列化
+
+Docker
+
+Docker Hub
 
 # E
 Execution - 执行
@@ -42,6 +54,8 @@ Feature - 特征
 Feature Extraction - 特征提取
 
 Feature Union
+
+Format - 格式
 
 # G
 Github
@@ -54,19 +68,25 @@ Java
 
 JNI
 
+Json
+
 Jupyter
 
 # L
-Label Encoding
-
 LeapFrame
+
+Load/Unload - 加载/卸载
 
 # M
 Machine Learning （ML) - 机器学习
 
 Maven
 
+Metadata - 元数据
+
 MLeap
+
+Model - 模型
 
 Module - 模块
 
@@ -80,16 +100,20 @@ Notebook
 NumPy
 
 # O
-One Hot Encoding
+Operation - 操作
 
 # P
 Package
 
 Pandas
 
+PCA
+
 Pip
 
 Pipeline
+
+Protobuf
 
 Python
 
@@ -119,11 +143,11 @@ Spark
 
 SQL
 
-String Indexing
-
 Submodule - 子模块
 
-Supervised - 监督
+Supervised/Unsupervised - 监督/非监督
+
+SVM
 
 # T
 Tensor - 张量
@@ -139,7 +163,9 @@ Transformer
 Transformation
 
 # U
-Unsupervised - 非监督
+URI
+
+UUID
 
 # V
 Vector - 向量
