@@ -1,0 +1,1 @@
+This glossary describes terminology and acronyms used in the MLeap project.
