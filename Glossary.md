@@ -40,6 +40,9 @@ Feature Union
 # G
 Github
 
+# I
+Integration - 集成
+
 # J
 Java
 
@@ -94,6 +97,8 @@ Scikit-learn
 Serialization - 序列化
 
 Spark
+
+Submodule - 子模块
 
 # T
 Tensor - 张量
