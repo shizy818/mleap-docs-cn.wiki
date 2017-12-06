@@ -11,7 +11,7 @@ API
 Azure
 
 # B
-Bundle - 包
+Bundle
 
 # C
 Classification - 分类
@@ -23,6 +23,8 @@ Clustering - 聚类
 Combust
 
 # D
+Databricks
+
 DataFrame
 
 Deserialization - 反序列化
@@ -30,8 +32,20 @@ Deserialization - 反序列化
 # E
 Execution - 执行
 
+# F
+Feature - 特征
+
+Feature Union
+
+# G
+Github
+
 # J
 Java
+
+JNI
+
+Jupyter
 
 # L
 LeapFrame
@@ -43,17 +57,25 @@ Maven
 
 MLeap
 
+Module - 模块
+
 # N
 Neural Networks - 神经网络
 
 Notebook
 
 # P
+Package
+
+Pip
+
 Pipeline
 
 Python
 
 PyPi
+
+PySpark
 
 # R
 Regression - 回归
@@ -63,6 +85,8 @@ Restful
 Runtime - 运行环境
 
 # S
+Sbt
+
 Scala
 
 Scikit-learn
@@ -72,8 +96,15 @@ Serialization - 序列化
 Spark
 
 # T
+Tensor - 张量
+
 Tensorflow
+
+Tensorflow Graph
 
 Training - 训练
 
 Transformer
+
+# Z
+Zeppelin
